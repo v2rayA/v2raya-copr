@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name: v2ray
-Version: 5.57.0
+Version: 5.57.2
 Release: 1%{?dist}
 Summary: A platform for building proxies to bypass network restrictions
 License: MIT
@@ -67,6 +67,9 @@ install -Dm755 v2ray -t %{buildroot}%{_bindir}/
 %{_bindir}/v2ray
 
 %changelog
+* Wed Dec 02 2026 zhullyb <zhullyb@outlook.com> - 5.57.2-1
+- new version
+
 * Thu Nov 26 2026 zhullyb <zhullyb@outlook.com> - 5.57.0-1
 - new version
 
