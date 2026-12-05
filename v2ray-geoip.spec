@@ -1,5 +1,5 @@
 Name: v2ray-geoip
-Version: 202611080027
+Version: 202612050636
 Release: 1%{?dist}
 Summary: GeoIP List for V2Ray
 License: CCPL:by-sa
@@ -18,6 +18,9 @@ install -Dm644 %{SOURCE0} %{buildroot}%{_datadir}/v2ray/geoip.dat
 %{_datadir}/v2ray/geoip.dat
 
 %changelog
+* Sat Dec 05 2026 zhullyb <zhullyb@outlook.com> - 202612050636-1
+- new version
+
 * Sun Nov 08 2026 zhullyb <zhullyb@outlook.com> - 202611080027-1
 - new version
 
