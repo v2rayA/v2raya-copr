@@ -1,5 +1,5 @@
 Name: v2ray-domain-list-community
-Version: 20270101043415
+Version: 20270102015221
 Release: 1%{?dist}
 Summary: A list of domains to be used as geosites for routing purpose in Project V
 License: MIT
@@ -42,6 +42,9 @@ install -Dm 644 LICENSE %{buildroot}%{_datadir}/licenses/%{name}/LICENSE
 %{_datadir}/v2ray/geosite.dat
 
 %changelog
+* Sat Jan 02 2027 zhullyb <zhullyb@outlook.com> - 20270102015221-1
+- new version
+
 * Fri Jan 01 2027 zhullyb <zhullyb@outlook.com> - 20270101043415-1
 - new version
 
